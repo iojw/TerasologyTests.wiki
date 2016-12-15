@@ -119,6 +119,6 @@ Facebook, Github, Google+, Reddit, Twitter and Youtube
 <a name="misc"></a>
 ## Miscellaneous
 - [ ] Verify that the version number at the bottom right matches the version number in the "Changelog" tab and the window title
-- [ ] Verify that clicking the "Leave" icon in the toolbar closes the Terasology 
+- [ ] Verify that clicking the "Leave" icon in the toolbar closes the Terasology launcher
 
 ![](http://i.imgur.com/PEVpuUM.gif)
