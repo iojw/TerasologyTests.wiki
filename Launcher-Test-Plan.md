@@ -84,7 +84,7 @@ Take note that there are different language settings available for the launcher 
 - [ ] Verify that you are presented with 4 different section: README.md, CHANGELOG.md, CONTRIBUTING.md and LICENSE
 
 
-![](http://i.imgur.com/mvAOt7m.png)
+![](http://i.imgur.com/3M1xdoK.gif)
 
 - Verify that the documents shown under each of these tabs correspond to the documents found in the TerasologyLauncher repository
  - [ ] README.md - https://github.com/MovingBlocks/TerasologyLauncher/blob/develop/README.md
