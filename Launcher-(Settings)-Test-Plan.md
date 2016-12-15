@@ -1,4 +1,4 @@
-[[HOME|Home]] > [[TERASOLOGY LAUNCHER DOCUMENTATION|Documentation]] > [[LAUNCHER (GENERAL) TEST PLAN|launcher-test-plan]]
+[[HOME|Home]] > [[TERASOLOGY LAUNCHER DOCUMENTATION|Documentation]] > [[LAUNCHER TEST PLAN|launcher-test-plan]]
 
 This page will cover a test plan for the Terasology launcher.
 
