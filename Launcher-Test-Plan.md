@@ -121,4 +121,4 @@ Facebook, Github, Google+, Reddit, Twitter and Youtube
 - [ ] Verify that the version number at the bottom right matches the version number in the "Changelog" tab and the window title
 - [ ] Verify that clicking the "Leave" icon in the toolbar closes the Terasology launcher
 
-![](http://i.imgur.com/CcJQRpY.gif)
+![](http://i.imgur.com/e5kjIV8.gifv)
