@@ -48,7 +48,7 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 - Open the chest
 - [ ] Verify that the chest contains a single Bronze Dagger
 
-![](http://i.imgur.com/W20wtpp.gif)
+![](http://i.imgur.com/oIMCQzx.gif)
 
 # Monster Tests
 
