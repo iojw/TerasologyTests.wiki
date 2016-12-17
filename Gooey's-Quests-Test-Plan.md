@@ -5,7 +5,7 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 - Download the Gooey's Quests module using the command `gradlew fetchModuleGooeysQuests` in the Terasology root directory
 - Compile and run the game using `gradlew game`
 - Load a new world with only Gooey's Quests module (and its dependencies) activated
-- [ ] Verify that the world loads with no errors or crashes by checking the console
+- [ ] Verify that the world loads with no crashes or errors by checking the console
 
 # Gooey Tests
 - [ ] After the world has loaded, verify that Gooey, Terasology's mascot, has spawned nearby!
