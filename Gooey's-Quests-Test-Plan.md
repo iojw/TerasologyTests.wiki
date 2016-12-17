@@ -19,7 +19,7 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 
 - Click on the "Please follow me" button
 - [ ] Verify that Gooey has sent a message in chat: "Lead the way, I will follow you"
-- Move away from Gooey a distance of greater than 5 blocks
+- Move away from Gooey a distance of greater than 4 blocks
 - [ ] Verify that Gooey follows you and moves within a distance of 4 blocks
 
 ![](http://i.imgur.com/Uq5GSNI.gif)
@@ -28,7 +28,7 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 - Open the dialog again, and click on the "Please stay here" button
 - [ ] Verify that Gooey has sent a message in chat: "Ok, I will stay here"
 - Move away from Gooey a distance a distance of greater than 4 blocks
-- [ ] Verify that Gooey does not follow you and stays where he is
+- [ ] Verify that Gooey does not follow you 
 
 ---
 
