@@ -1,0 +1,56 @@
+The following page will contain a test plan for the [Gooey's Quests module](https://github.com/Terasology/gooeysquests).
+
+# Setup
+
+- Download the Gooey's Quests module using the command `gradlew fetchModuleGooeysQuests` in the Terasology root directory
+- Compile and run the game using `gradlew game`
+- Create a new world with only Gooey's Quests module (and its dependencies activated)
+- [ ] Verify that the world loads with no errors or crashes by checking the console
+
+# Gooey Tests
+- [ ] After the world has loaded, verify that Gooey, Terasology's mascot, has spawned nearby!
+- [ ] Verify that Gooey has sent a message in chat: "Hi, up for some dungeon exploration?"
+
+![](http://i.imgur.com/9MXu2ve.png)
+
+- [ ] Verify that a dialog appears when the press the "Use Target" button (E by default) on Gooey, containing a message and 4 choices as shown here:
+
+![](http://i.imgur.com/iLmflpq.png)
+
+- Click on the "Please follow me" button
+- [ ] Verify that Gooey has sent a message in chat: "Lead the way, I will follow you"
+- Move away from Gooey a distance of greater than 5 blocks
+- [ ] Verify that Gooey follows you and moves within a distance of 5 blocks
+
+![](http://i.imgur.com/lOKZ6Y8.gif)
+
+
+- Open the dialog again, and click on the "Please stay here" button
+- [ ] Verify that Gooey has sent a message in chat: "Ok, I will stay here"
+- Move away from Gooey a distance a distance of greater than 5 blocks
+- [ ] Verify that Gooey does not follow you and stays where he is
+
+---
+
+- Open the dialog again, and click on the "Yes, please add a dungeon to this world" 
+- [ ] Verify that Gooey has sent a message in chat: "Ha ha, that will be fun!"
+- [ ] Look around, and verify that a new dungeon entrance has appeared in a nearby mountain:
+
+![](http://i.imgur.com/3HFqGmu.png)
+![](http://i.imgur.com/I0Ykjvm.gif)
+
+- Open the dialog again, and click on the "That's all" button
+- [ ] Verify that dialog closes and nothing else happens
+
+# Monster Tests
+
+- Getting ready to run away, spawn a Skeleton by typing `spawnPrefab skeleton` in the console (`)
+- Start running away from the Skeleton!
+- [ ] Verify that the Skeleton chases you continuously
+- Stop running away and let the Skeleton catch up to you
+- [ ] Verify that the Skeleton deals damage to you and kills you after 3 attacks
+
+
+
+
+
