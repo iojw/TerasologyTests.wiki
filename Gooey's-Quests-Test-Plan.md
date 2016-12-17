@@ -13,7 +13,7 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 
 ![](http://i.imgur.com/9MXu2ve.png)
 
-- [ ] Verify that a dialog appears when the press the "Use Target" button (E by default) on Gooey, containing a message and 4 choices as shown here:
+- [ ] Verify that a dialog appears when the press the "Use Target" button (E by default) on Gooey, containing a message and 4 choices as shown here
 
 ![](http://i.imgur.com/iLmflpq.png)
 
@@ -34,7 +34,7 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 
 - Open Gooey's dialog again, and click on the "Yes, please add a dungeon to this world" 
 - [ ] Verify that Gooey has sent a message in chat: "Ha ha, that will be fun!"
-- [ ] Look around, and verify that a new dungeon entrance has appeared in a nearby mountain:
+- [ ] Look around, and verify that a new dungeon entrance has appeared in a nearby mountain
 
 ![](http://i.imgur.com/3HFqGmu.png)
 
