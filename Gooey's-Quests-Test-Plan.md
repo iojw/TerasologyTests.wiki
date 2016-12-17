@@ -43,7 +43,7 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 
 # Dungeon Tests
 
-- Enter the dungeon generated before
+- Enter the dungeon generated from before
 - [ ] Verify that a single chest is present in the dungeon
 - Open the chest
 - [ ] Verify that the chest contains a single Bronze Dagger
