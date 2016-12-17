@@ -25,20 +25,20 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 ![](http://i.imgur.com/Uq5GSNI.gif)
 
 
-- Open the dialog again, and click on the "Please stay here" button
+- Open Gooey's dialog again, and click on the "Please stay here" button
 - [ ] Verify that Gooey has sent a message in chat: "Ok, I will stay here"
 - Move away from Gooey a distance a distance of greater than 4 blocks
 - [ ] Verify that Gooey does not follow you 
 
 ---
 
-- Open the dialog again, and click on the "Yes, please add a dungeon to this world" 
+- Open Gooey's dialog again, and click on the "Yes, please add a dungeon to this world" 
 - [ ] Verify that Gooey has sent a message in chat: "Ha ha, that will be fun!"
 - [ ] Look around, and verify that a new dungeon entrance has appeared in a nearby mountain:
 
 ![](http://i.imgur.com/3HFqGmu.png)
 
-- Open the dialog again, and click on the "That's all" button
+- Open Gooey's dialog again, and click on the "That's all" button
 - [ ] Verify that dialog closes and nothing else happens
 
 # Monster Tests
