@@ -43,7 +43,7 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 
 # Monster Tests
 
-- Getting ready to run away, spawn a Skeleton by typing `spawnPrefab skeleton` in the console (` or F1 by default)
+- Getting ready to run away, spawn a Skeleton by typing `spawnPrefab skeleton` in the console  (` or F1 by default)
 - Start running away from the Skeleton!
 - [ ] Verify that the Skeleton chases you continuously
 
