@@ -4,7 +4,7 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 
 - Download the Gooey's Quests module using the command `gradlew fetchModuleGooeysQuests` in the Terasology root directory
 - Compile and run the game using `gradlew game`
-- Load a new world with only Gooey's Quests module (and its dependencies) activated
+- Load a new world with only Gooey's Quests module (and its dependencies) activated using the seed `qjRr4iMEWpqdl83Ra4wkYy2mMaHQVm8l`
 - [ ] Verify that the world loads with no crashes or errors by checking the console
 
 # Gooey Tests
@@ -41,6 +41,15 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 - Open Gooey's dialog again, and click on the "That's all" button
 - [ ] Verify that dialog closes and nothing else happens
 
+# Dungeon Tests
+
+- Enter the dungeon generated before
+- [ ] Verify that a single chest is present in the dungeon
+- Open the chest
+- [ ] Verify that the chest contains a single Bronze Dagger
+
+![](http://i.imgur.com/W20wtpp.gif)
+
 # Monster Tests
 
 - Getting ready to run away, spawn a Skeleton by typing `spawnPrefab Skeleton` in the console  (open with ` or F1 by default)
@@ -53,6 +62,8 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 - [ ] Verify that the Skeleton deals damage to you and kills you after 3 attacks
 
 ![](http://i.imgur.com/Kg7pCAC.png)
+
+
 
 
 
