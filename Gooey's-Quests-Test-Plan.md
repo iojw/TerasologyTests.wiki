@@ -20,14 +20,14 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 - Click on the "Please follow me" button
 - [ ] Verify that Gooey has sent a message in chat: "Lead the way, I will follow you"
 - Move away from Gooey a distance of greater than 5 blocks
-- [ ] Verify that Gooey follows you and moves within a distance of 5 blocks
+- [ ] Verify that Gooey follows you and moves within a distance of 4 blocks
 
-![](http://i.imgur.com/lOKZ6Y8.gif)
+![](http://i.imgur.com/Uq5GSNI.gif)
 
 
 - Open the dialog again, and click on the "Please stay here" button
 - [ ] Verify that Gooey has sent a message in chat: "Ok, I will stay here"
-- Move away from Gooey a distance a distance of greater than 5 blocks
+- Move away from Gooey a distance a distance of greater than 4 blocks
 - [ ] Verify that Gooey does not follow you and stays where he is
 
 ---
@@ -37,7 +37,6 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 - [ ] Look around, and verify that a new dungeon entrance has appeared in a nearby mountain:
 
 ![](http://i.imgur.com/3HFqGmu.png)
-![](http://i.imgur.com/I0Ykjvm.gif)
 
 - Open the dialog again, and click on the "That's all" button
 - [ ] Verify that dialog closes and nothing else happens
@@ -47,10 +46,13 @@ The following page will contain a test plan for the [Gooey's Quests module](http
 - Getting ready to run away, spawn a Skeleton by typing `spawnPrefab skeleton` in the console (`)
 - Start running away from the Skeleton!
 - [ ] Verify that the Skeleton chases you continuously
+
+![](http://i.imgur.com/haw6vKH.gif)
+
 - Stop running away and let the Skeleton catch up to you
 - [ ] Verify that the Skeleton deals damage to you and kills you after 3 attacks
 
-
+![](http://i.imgur.com/Kg7pCAC.png)
 
 
 
