@@ -52,7 +52,7 @@ The following example shows how to create the same grid without having to specif
         ]
 ```
 
-You can even set the next row's gap can be directly after the wrap keyword. For example,  
+You can even set the next row's gap can be directly after the `wrap` keyword. For example,  
 `"cc": "wrap 15"` will make the row gap 15 pixels high.
 
 
