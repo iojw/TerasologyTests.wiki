@@ -58,7 +58,7 @@ You can even set the next row's gap can be directly after the wrap keyword. For 
 
 ## Merging and Splitting Cells
 
-It is equally easy to split or span cells. Here is how to create the next grid.
+It is equally easy to `split` or `span` cells. Here is how to create the next grid.
 
 ```javascript
     {
@@ -92,7 +92,7 @@ It is equally easy to split or span cells. Here is how to create the next grid.
 ```
 ![](http://i.imgur.com/M9Vlvki.png)
 
-`span` optionally takes two indexes, `x` and `y`. This means that you can span cells like this:
+`span` optionally takes two indexes, `x` and `y`. This means that you can `span` cells like this:
 
 ```javascript
     {
@@ -147,7 +147,7 @@ It is equally easy to split or span cells. Here is how to create the next grid.
 ```
 ![](http://i.imgur.com/fhAsSQ6.png)
 
-It is equally easy and intuitive to split cells.
+It is equally easy and intuitive to `split` cells.
 
 ```javascript
     {
@@ -189,7 +189,7 @@ It is equally easy and intuitive to split cells.
 ```
 ![](http://i.imgur.com/RLnATMr.png)
 
-It is of course possible to both `span` and `split` cells at the same time. You can for instance span three cells and split that three-cell-wide cell into two.
+It is of course possible to both `span` and `split` cells at the same time. You can for instance `span` three cells and `split` that three-cell-wide cell into two.
 
 ## Using Absolute Cell Coordinates
 
@@ -539,3 +539,7 @@ And for components:
     }
 ```
 Components will never "push" the column/row's size to be larger using the grow keyword.
+
+---
+
+For a full documentation of `MigLayout`'s features, check out the official site of the Swing implementation at http://www.migcomponents.com/
