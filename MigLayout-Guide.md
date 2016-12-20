@@ -1,6 +1,6 @@
-This page will provide a quick introduction to the `MigLayout` NUI widget in Terasology, based on guide at http://www.miglayout.com/QuickStart.pdf. Make sure to check out our [NUI Quick Start](https://github.com/Terasology/TutorialNui/wiki/Quick-Start) page if you're not familiar with the NUI framework.
+This page will provide a quick introduction to the `MigLayout` NUI widget in Terasology, based on guide at http://www.miglayout.com/QuickStart.pdf. Make sure to check out our [NUI Quick Start](https://github.com/Terasology/TutorialNui/wiki/Quick-Start) page first if you're not familiar with the NUI framework.
 
-# Adding Components to the Grid
+## Adding Components to the Grid
 
 Adding components to a `MigWidget` is as simple as writing text and follows the same basic principle. If you just add them they will end up on the same row. When you want to change to next row you specify the constraint "newline" under the `cc` property of the `layoutInfo` in the component and the next component will appear the next row. For example:
 
@@ -54,7 +54,7 @@ You can even set the next row's gap can be directly after the wrap keyword. For 
 `cc: "wrap 15"` will make the row gap 15 pixels high.
 
 
-# Merging and Splitting Cells
+## Merging and Splitting Cells
 
 It is equally easy to split or span cells. Here is how to create the next grid.
 
@@ -191,7 +191,7 @@ It is equally easy and intuitive to split cells.
 
 It is of course possible to both span and split cells at the same time. You can for instance span three cells and split that three-cell-wide cell into two.
 
-# Using Absolute Cell Coordinates
+## Using Absolute Cell Coordinates
 
 If you don't want to use the "flow" way to put components into grid positions you can instead use absolute coordinates. For instance:
 
@@ -264,7 +264,7 @@ You can also use the absolute cell way to span and split cells. If a component i
 ```
 ![](http://i.imgur.com/CmM8YZp.png)
 
-# Specifying Gaps
+## Specifying Gaps
 
 Generally gaps are added where they make sense and this is performed on a platform by platform basis. 
 
@@ -272,7 +272,7 @@ For instance **Mac OS X** will have bigger gaps than **Windows** or **Linux** in
 
 There are two kinds of gaps - Grid row gaps and Component gaps. They default to proper values but you can change them however you like.
 
-# Grid gaps
+### Grid gaps
 
 In the grid illustrations above they are the small spacing columns and rows between the real columns and rows. Their size can be set in the column and rows constraints under the `MigLayout` object. For instance, 
 
@@ -296,7 +296,7 @@ Note that you can specify the gap when using the "wrap" keyword. e.g. `wrap 15px
 
 The space between the square brackets [ (here..) ] is the place where you specify the row and component constraints such as alignment and size. More on this later.
 
-# Component gaps
+### Component gaps
 
 The only situation where there is a default component gap > 0 is between components in the same (thus split) cell. You can however change this by specifying a gap size when adding the component. Gaps around components is the distance to the closest edge, may it be the cell "wall" or another component in the same cell. 
 
@@ -337,7 +337,7 @@ If we use the first example this is how it would be:
 
 There are many gap constraints, such as "gaptop". You can read about them in the Cheat Sheet or White Paper on www.migcomponents.com.
 
-# Component Sizes
+## Component Sizes
 
 Components have sizes provided by the GUI framework in some way. `MigLayout` has support for minimum/preferred/maximum size. You can override these sizes and for and extend the functionality by providing the sizes in the constraints. 
 
@@ -369,7 +369,7 @@ There are a lot of short ways to set the sizes, for instance "40!" means that al
     }
 ```
 
-# Row and Column sizes
+## Row and Column sizes
 
 Rows and columns default to the size of the largest component in the column/row. This can be overridden and it works exactly the same ways as the component sizes above. 
 
@@ -387,7 +387,7 @@ You specify the column/row size in the corresponding constraint, normally when c
 
 Did you see the "min!" part? "min", "pref", "max" can be used on both component and column/row sizes to refer to the original size. So "min!" means that minimum, preferred and maximum size will all be set to the minimum size of the row, ensuring the row will for sure get its minimum size.
 
-# Component Alignment
+## Component Alignment
 
 Components that are alone in a cell can be aligned within that cell, if there is space left over. You can specify this in the column/row constraints to get a default align for the components and/or you can specify it in the component's constraints.
 
@@ -417,7 +417,7 @@ Note that you can use the first letter of the alignment if you prefer.
 
 If you have more than one component in a cell the alignment keywords will not work since the behavior would be indeterministic. You can however accomplish the same thing by setting a gap before and/or after the components. That gap may have a minimum size of 0 and a preferred size of a really large value to create a "pushing" gap. There is even a keyword for this: "push". So "gapleft push" will be the same as "align right" and work for multi-component cells as well.
 
-# Docking Components
+## Docking Components
 
 You can dock components as well. The docking components is always placed outside the normal layout. You can mix grid and docking components in the same layout.
 
@@ -488,7 +488,7 @@ Note that a docked component "cuts off" that part which means that the ordering 
 
 Docking components is a very good and easy way to layout panels but its usages are many. You can get spacing around the docking components by using normal Component Gaps as described above.
 
-# Growing and Shrinking Components Depending on Available Space
+## Growing and Shrinking Components Depending on Available Space
 
 The grow and shrink behavior for both columns/rows and components are extremely customizable with `MigLayout`. You can divide them into grow/shrink priority groups, so that one or a group of grows/shrinks to their max/min size before the next groups are even considered. It is also possible to set the weight for how keen they should be to grow/shrink within that priority group. See the documentation for a thorough explanation but it is safe to say that you will not be out of options.
 
