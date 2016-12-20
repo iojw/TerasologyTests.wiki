@@ -2,7 +2,7 @@ This page will provide a quick introduction to the `MigLayout` NUI widget in Ter
 
 ## Adding Components to the Grid
 
-Adding components to a `MigWidget` is as simple as writing text and follows the same basic principle. If you just add them they will end up on the same row. When you want to change to next row you specify the constraint "newline" under the `cc` property of the `layoutInfo` in the component and the next component will appear the next row. For example:
+Adding components to a `MigWidget` is as simple as writing text and follows the same basic principle. If you just add them they will end up on the same row. When you want to change to next row you specify the constraint `newline` under the `cc` property of the `layoutInfo` of the component and the next component will appear the next row. For example:
 
 ```javascript
     {
@@ -32,15 +32,12 @@ Adding components to a `MigWidget` is as simple as writing text and follows the 
         "layoutInfo": {
             "cc": ""
         }
-    },
-
+    }
 ```
-
 ![](http://i.imgur.com/w3Ze4he.png)
-
 The grid can also be set to auto wrap at a specific column index by specifying that in the layout constraint when creating the layout manager. 
 
-The following example shows how to create the same grid without having to specify the "wrap" when adding comp3. It means that the grid should auto wrap after column 3 and there will thus not be a fourth column.
+The following example shows how to create the same grid without having to specify the `"wrap"` when adding comp3. It means that the grid should auto wrap after column 3 and there will thus not be a fourth column.
 
 ```javascript
 "type": "migLayout",
@@ -50,8 +47,8 @@ The following example shows how to create the same grid without having to specif
         ]
 ```
 
-You can even set the next row's gap can be directly after the wrap keyword. For example,
-`cc: "wrap 15"` will make the row gap 15 pixels high.
+You can even set the next row's gap can be directly after the wrap keyword. For example,  
+`"cc": "wrap 15"` will make the row gap 15 pixels high.
 
 
 ## Merging and Splitting Cells
@@ -59,37 +56,35 @@ You can even set the next row's gap can be directly after the wrap keyword. For 
 It is equally easy to split or span cells. Here is how to create the next grid.
 
 ```javascript
-"contents":[
-            {
-                "type": "UILabel",
-                "text": "comp1",
-                "layoutInfo": {
-                    "cc": ""
-                }
-            },
-            {
-                "type": "UILabel",
-                "text": "comp2",
-                "layoutInfo": {
-                    "cc": "span 2" // The UILabel will span two cells
-                }
-            },
-            {
-                "type": "UILabel",
-                "text": "comp3",
-                "layoutInfo": {
-                    "cc": "wrap" // Wrap to the next row
-                }
-            },
-            {
-                "type": "UILabel",
-                "text": "comp4",
-                "layoutInfo": {
-                    "cc": "span" // Span without count means span whole row
-                }
-            }
+    {
+        "type": "UILabel",
+        "text": "comp1",
+        "layoutInfo": {
+            "cc": ""
+        }
+    },
+    {
+        "type": "UILabel",
+        "text": "comp2",
+        "layoutInfo": {
+            "cc": "span 2" // The UILabel will span two cells
+        }
+    },
+    {
+        "type": "UILabel",
+        "text": "comp3",
+        "layoutInfo": {
+            "cc": "wrap" // Wrap to the next row
+        }
+    },
+    {
+        "type": "UILabel",
+        "text": "comp4",
+        "layoutInfo": {
+            "cc": "span" // Span without count means span whole row
+        }
+    }
 ```
-
 ![](http://i.imgur.com/M9Vlvki.png)
 
 Span optionally takes two indexes, x and y. This means that you can span cells like this:
@@ -188,7 +183,6 @@ It is equally easy and intuitive to split cells.
     }
 ```
 ![](http://i.imgur.com/RLnATMr.png)
-
 It is of course possible to both span and split cells at the same time. You can for instance span three cells and split that three-cell-wide cell into two.
 
 ## Using Absolute Cell Coordinates
@@ -229,7 +223,6 @@ If you don't want to use the "flow" way to put components into grid positions yo
 This would produce the same grid as the first example at the top.
 
 ![](http://i.imgur.com/Y7JnBW2.png)
-
 You can also use the absolute cell way to span and split cells. If a component is put in a cell that already has a component the cell will be split and both cells will end up in the same cell, sharing its space. To make the same grid as the second example above you do like this:
 
 ```javascript
@@ -289,7 +282,6 @@ In the grid illustrations above they are the small spacing columns and rows betw
 This would create something like this:
 
 ![](http://i.imgur.com/GhwCR5S.png)
-
 where the bigger spacing row and column is 20 pixels. You can of course use any unit to specify the size but the default default is pixels (you can change this though). For instance "20mm" will make it 20 millimeters wide. 
 
 Note that you can specify the gap when using the "wrap" keyword. e.g. `wrap 15px` as mentioned before.
@@ -332,9 +324,7 @@ If we use the first example this is how it would be:
         }
     }
 ```
-
 ![](http://i.imgur.com/Gm55FBb.png)
-
 There are many gap constraints, such as "gaptop". You can read about them in the Cheat Sheet or White Paper on www.migcomponents.com.
 
 ## Component Sizes
@@ -479,7 +469,6 @@ You can dock components as well. The docking components is always placed outside
         }
     }
 ```
-
 ![](http://i.imgur.com/uMot6TF.png)
 
 Note that a docked component "cuts off" that part which means that the ordering of the docking components is important for how the corners are used. If the comp4E component was moved first in the code the table would look like this instead:
