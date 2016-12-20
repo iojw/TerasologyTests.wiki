@@ -1,8 +1,0 @@
-- [[Home]]
-- [[Getting Started]]
-- [[Setup Guide]]
-- [[Documentation]]
- - [[Create New Release]]
- - [[Add New Translation]]
- - [[Launcher (General) Test Plan|launcher-test-plan]]
- - [[Launcher (Settings) Test Plan|settings-test-plan]]
