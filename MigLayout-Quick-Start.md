@@ -338,7 +338,7 @@ There are many other gap constraints, such as `gaptop`. You can read about them 
 
 ## Component Sizes
 
-Components have sizes provided by the GUI framework in some way. `MigLayout` has support for minimum/preferred/maximum size. You can override these sizes and for and extend the functionality by providing the sizes in the constraints. 
+`MigLayout` has support for minimum/preferred/maximum size. You can override these sizes and extend the functionality by providing the sizes in the constraints. 
 
 The sizes are specified in the form: "min:preferred:max" (E.g. `10:20:40`). A size not specified will default to the component's corresponding size (E.g. `10::40` will set the min and max size but preserve the original preferred size).
 
@@ -488,13 +488,11 @@ Docking components is a very good and easy way to layout panels but its usages a
 
 ## Growing and Shrinking Components Depending on Available Space
 
-The grow and shrink behavior for both columns/rows and components are extremely customizable with `MigLayout`. You can divide them into grow/shrink priority groups, so that one or a group of grows/shrinks to their max/min size before the next groups are even considered. It is also possible to set the weight for how keen they should be to grow/shrink within that priority group. See the documentation for a thorough explanation but it is safe to say that you will not be out of options.
+The grow and shrink behavior for both columns/rows and components are extremely customizable with `MigLayout`. You can divide them into grow/shrink priority groups, so that one or a group of grows/shrinks to their max/min size before the next groups are even considered. It is also possible to set the weight for how keen they should be to grow/shrink within that priority group. 
 
-Components and rows/columns will by default shrink to their minimum sizes if space is scarce. A
-column/row's minimum size is by default the largest minimum size of its components.
+Components and rows/columns will by default shrink to their minimum sizes if space is scarce. A column/row's minimum size is by default the largest minimum size of its components.
 
-What is normally enough to know is how to make a component or row/column grow and/or disallow it to
-shrink. Examples:
+What is normally enough to know is how to make a component or row/column grow and/or disallow it to shrink. Examples:
 
 ```javascript
 "type": "migLayout",
