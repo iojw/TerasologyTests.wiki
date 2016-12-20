@@ -488,11 +488,11 @@ Docking components is a very good and easy way to layout panels but its usages a
 
 ## Growing and Shrinking Components Depending on Available Space
 
-The grow and shrink behavior for both columns/rows and components are extremely customizable with `MigLayout`. You can divide them into grow/shrink priority groups, so that one or a group of grows/shrinks to their max/min size before the next groups are even considered. It is also possible to set the weight for how keen they should be to grow/shrink within that priority group. 
+The `grow` and `shrink` behavior for both columns/rows and components are extremely customizable with `MigLayout`. You can divide them into `grow`/`shrink` priority groups, so that one or a group of `grows`/`shrinks` to their `max`/`min` size before the next groups are even considered. It is also possible to set the weight for how keen they should be to `grow`/`shrink` within that priority group. 
 
-Components and rows/columns will by default shrink to their minimum sizes if space is scarce. A column/row's minimum size is by default the largest minimum size of its components.
+Components and rows/columns will by default `shrink` to their minimum sizes if space is scarce. A column/row's minimum size is by default the largest minimum size of its components.
 
-What is normally enough to know is how to make a component or row/column grow and/or disallow it to shrink. Examples:
+What is normally enough to know is how to make a component or row/column `grow` and/or disallow it to `shrink`. Examples:
 
 ```javascript
 "type": "migLayout",
@@ -536,7 +536,7 @@ And for components:
         }
     }
 ```
-Components will never "push" the column/row's size to be larger using the grow keyword.
+Components will never "push" the column/row's size to be larger using the `grow` keyword.
 
 ---
 
