@@ -1,12 +1,12 @@
-Terasology's `MigLayout` is a full implementation of Swings MiG Layout based on Terasology's NUI Interface framework.
+Terasology's `MigLayout` is a full implementation of Swings MiG Layout based on Terasology's NUI interface framework.
 
-This page will provide a quick introduction to the `MigLayout` NUI widget in Terasology, based on the Swing guide at http://www.miglayout.com/QuickStart.pdf. 
+This page will provide a quick introduction to the `MigLayout` widget, based on the Swing guide at http://www.miglayout.com/QuickStart.pdf. 
 
-Make sure to check out our [NUI Quick Start](https://github.com/Terasology/TutorialNui/wiki/Quick-Start) page first if you're not familiar with the NUI framework.
+Make sure to check out our [NUI Quick Start](https://github.com/Terasology/TutorialNui/wiki/Quick-Start) guide first if you're not familiar with Terasology's NUI framework.
 
 ## Adding Components to the Grid
 
-Adding components to a `MigWidget` is as simple as writing text and follows the same basic principle. If you just add them they will end up on the same row. When you want to change to next row you specify the constraint `wrap` under the `cc` property in the `layoutInfo` of the component and the next component will appear the next row. For example:
+Adding components to a `MigLayout` is as simple as writing text and follows the same basic principle. If you just add them they will end up on the same row. When you want to change to next row you specify the constraint `wrap` under the `cc` property in the `layoutInfo` of the component and the next component will appear the next row. For example:
 
 ```javascript
     {
