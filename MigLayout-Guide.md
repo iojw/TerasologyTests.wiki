@@ -1,4 +1,8 @@
-This page will provide a quick introduction to the `MigLayout` NUI widget in Terasology, based on guide at http://www.miglayout.com/QuickStart.pdf. Make sure to check out our [NUI Quick Start](https://github.com/Terasology/TutorialNui/wiki/Quick-Start) page first if you're not familiar with the NUI framework.
+Terasology's `MigLayout` is a full implementation of Swings MiG Layout based on Terasology's NUI Interface framework.
+
+This page will provide a quick introduction to the `MigLayout` NUI widget in Terasology, based on the Swing guide at http://www.miglayout.com/QuickStart.pdf. 
+
+Make sure to check out our [NUI Quick Start](https://github.com/Terasology/TutorialNui/wiki/Quick-Start) page first if you're not familiar with the NUI framework.
 
 ## Adding Components to the Grid
 
@@ -88,7 +92,7 @@ It is equally easy to split or span cells. Here is how to create the next grid.
 ```
 ![](http://i.imgur.com/M9Vlvki.png)
 
-Span optionally takes two indexes, x and y. This means that you can span cells like this:
+`span` optionally takes two indexes, `x` and `y`. This means that you can span cells like this:
 
 ```javascript
     {
@@ -185,7 +189,7 @@ It is equally easy and intuitive to split cells.
 ```
 ![](http://i.imgur.com/RLnATMr.png)
 
-It is of course possible to both span and split cells at the same time. You can for instance span three cells and split that three-cell-wide cell into two.
+It is of course possible to both `span` and `split` cells at the same time. You can for instance span three cells and split that three-cell-wide cell into two.
 
 ## Using Absolute Cell Coordinates
 
@@ -226,7 +230,7 @@ This would produce the same grid as the first example at the top.
 
 ![](http://i.imgur.com/Y7JnBW2.png)
 
-You can also use the absolute cell way to span and split cells. If a component is put in a cell that already has a component the cell will be split and both cells will end up in the same cell, sharing its space. To make the same grid as the second example above you do like this:
+You can also use the absolute cell way to `span` and `split` cells. If a component is put in a cell that already has a component the cell will be split and both cells will end up in the same cell, sharing its space. To make the same grid as the second example above you do like this:
 
 ```javascript
     {
@@ -336,9 +340,9 @@ There are many other gap constraints, such as `gaptop`. You can read about them 
 
 Components have sizes provided by the GUI framework in some way. `MigLayout` has support for minimum/preferred/maximum size. You can override these sizes and for and extend the functionality by providing the sizes in the constraints. 
 
-The sizes are specified in the form: "min:preferred:max" (E.g. "10:20:40"). A size not specified will default to the component's corresponding size (E.g. "10::40" will set the min and max size but preserve the original preferred size).
+The sizes are specified in the form: "min:preferred:max" (E.g. `10:20:40`). A size not specified will default to the component's corresponding size (E.g. `10::40` will set the min and max size but preserve the original preferred size).
 
-There are a lot of short ways to set the sizes, for instance "40!" means that all three sizes will be set to 40. For example:
+There are a lot of short ways to set the sizes, for instance `40!` means that all three sizes will be set to 40. For example:
 
 ```javascript
     {
