@@ -340,7 +340,7 @@ There are many other gap constraints, such as `gaptop`. You can read about them 
 
 `MigLayout` has support for minimum/preferred/maximum size. You can override these sizes and extend the functionality by providing the sizes in the constraints. 
 
-The sizes are specified in the form: "min:preferred:max" (E.g. `10:20:40`). A size not specified will default to the component's corresponding size (E.g. `10::40` will set the min and max size but preserve the original preferred size).
+The sizes are specified in the form: "min:preferred:max" (e.g. `10:20:40`). A size not specified will default to the component's corresponding size (e.g. `10::40` will set the min and max size but preserve the original preferred size).
 
 There are a lot of short ways to set the sizes, for instance `40!` means that all three sizes will be set to 40. For example:
 
