@@ -38,7 +38,7 @@ Adding components to a `MigWidget` is as simple as writing text and follows the 
 
 The grid can also be set to auto wrap at a specific column index by specifying that in the layout constraint when creating the layout manager. 
 
-The following example shows how to create the same grid without having to specify the `"wrap"` when adding comp3. It means that the grid should auto wrap after column 3 and there will thus not be a fourth column.
+The following example shows how to create the same grid without having to specify the `wrap` when adding comp3. It means that the grid should auto wrap after column 3 and there will thus not be a fourth column.
 
 ```javascript
 "type": "migLayout",
@@ -286,9 +286,9 @@ This would create something like this:
 
 ![](http://i.imgur.com/GhwCR5S.png)
 
-where the bigger spacing row and column is 20 pixels. You can of course use any unit to specify the size but the default default is pixels (you can change this though). For instance "20mm" will make it 20 millimeters wide. 
+where the bigger spacing row and column is 20 pixels. You can of course use any unit to specify the size but the default default is pixels (you can change this though). For instance `20mm` will make it 20 millimeters wide. 
 
-Note that you can specify the gap when using the "wrap" keyword. e.g. `wrap 15px` as mentioned before.
+Note that you can specify the gap when using the `wrap` keyword. e.g. `wrap 15px` as mentioned before.
 
 The space between the square brackets [ (here..) ] is the place where you specify the row and component constraints such as alignment and size. More on this later.
 
@@ -330,7 +330,7 @@ If we use the first example this is how it would be:
 ```
 ![](http://i.imgur.com/Gm55FBb.png)
 
-There are many gap constraints, such as "gaptop". You can read about them in the Cheat Sheet or White Paper on www.migcomponents.com.
+There are many other gap constraints, such as `gaptop`. You can read about them in the Cheat Sheet or White Paper on www.migcomponents.com.
 
 ## Component Sizes
 
@@ -410,7 +410,7 @@ and/or when you add the components:
 
 Note that you can use the first letter of the alignment if you prefer.
 
-If you have more than one component in a cell the alignment keywords will not work since the behavior would be indeterministic. You can however accomplish the same thing by setting a gap before and/or after the components. That gap may have a minimum size of 0 and a preferred size of a really large value to create a "pushing" gap. There is even a keyword for this: "push". So "gapleft push" will be the same as "align right" and work for multi-component cells as well.
+If you have more than one component in a cell the alignment keywords will not work since the behavior would be indeterministic. You can however accomplish the same thing by setting a gap before and/or after the components. That gap may have a minimum size of 0 and a preferred size of a really large value to create a "pushing" gap. There is even a keyword for this: `push`. So `gapleft push` will be the same as `align right` and work for multi-component cells as well.
 
 ## Docking Components
 
@@ -530,7 +530,7 @@ And for components:
         "type": "UILabel",
         "text": "comp4",
         "layoutInfo": {
-            "cc": "shrink 0" // Will not shrink.
+            "cc": "shrink 0" // Will not shrink
         }
     }
 ```
