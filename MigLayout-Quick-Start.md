@@ -384,7 +384,7 @@ You specify the column/row size in the corresponding constraint, normally when c
         ]
 ```
 
-Did you see the "min!" part? "min", "pref", "max" can be used on both component and column/row sizes to refer to the original size. So "min!" means that minimum, preferred and maximum size will all be set to the minimum size of the row, ensuring the row will for sure get its minimum size.
+Did you see the `min!` part? `min`, `pref`, `max` can be used on both component and column/row sizes to refer to the original size. So `min!` means that minimum, preferred and maximum size will all be set to the minimum size of the row, ensuring the row will for sure get its minimum size.
 
 ## Component Alignment
 
