@@ -368,7 +368,7 @@ There are a lot of short ways to set the sizes, for instance `40!` means that al
     }
 ```
 
-## Row and Column sizes
+## Row and Column Sizes
 
 Rows and columns default to the size of the largest component in the column/row. This can be overridden and it works exactly the same ways as the component sizes above. 
 
